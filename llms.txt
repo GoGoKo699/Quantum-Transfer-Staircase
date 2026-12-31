@@ -1,0 +1,24 @@
+# Quantum transfer staircase
+
+What happens when a channel can hold only part of an excitation?
+
+In any interval just shorter than one traversal the sender can have an arbitrarily small
+influence on the receiver. The receiver can gain at most the mass already in the channel,
+up to this small error. Compact pulses with smooth edges attain the resulting integer
+bound.
+
+The Hamiltonian can vary in time. Its nearest-neighbor hopping magnitudes are at most
+one. The single excitation evolves coherently, without measurements, and the cap applies
+to the sum over the entire interior.
+
+- [Overview and result](README.md)
+- [Assumptions and example](science/README.md)
+- [Why a fractional last portion costs a full crossing](science/cone.md)
+- [Compact translating packets and exact endpoint control](science/packet.md)
+- [Thirty questions, dependencies and background reading](learning/README.md)
+- [Prior work and comparisons](references/README.md)
+- [Bibliographic entries](references/bibliography.bib)
+- [Reproduction and numerical tolerances](verification/README.md)
+- [Executable checks](verification/check.py)
+
+Integrate a controlled wave packet and check the hopping cap and final shape.
