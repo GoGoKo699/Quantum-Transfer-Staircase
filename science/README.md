@@ -41,6 +41,9 @@ final crossing at leading order.
 - [Why a fractional last portion costs a full crossing](cone.md)
 - [Compact translating packets and exact endpoint control](packet.md)
 
+For a passive directed chain, [the first arrival](directed.md) has a different
+speed and a square-root time window. Compare the role of the same interior cap.
+
 See [how to reproduce the example checks](../verification/README.md), the
 [learning map](../learning/README.md) and [related work](../references/README.md).
 

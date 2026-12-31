@@ -22,6 +22,15 @@ intervals.
 [Read the model and example](../science/README.md) ·
 [Find the sources](../references/README.md)
 
+### From a spin flip to an excitation that may be lost
+
+For the [one-way comparison](../science/directed.md), read M. B. Plenio and
+P. L. Knight, [*The Quantum Jump Approach to Dissipative Dynamics in Quantum Optics*](https://arxiv.org/pdf/quant-ph/9702007v1#page=27),
+§IV.A, equations (66)–(67). The squared norm of the unnormalized vector
+accounts for survival. Since any jump empties this chain, the sum of its
+interior squared amplitudes already gives the occupation charged in M04.
+Renormalizing after a loss-free interval would change the constraint.
+
 ## Background
 
 ### M01 · What moves along the chain?
@@ -125,7 +134,8 @@ Builds on M13 · [Why a fractional last portion costs a full crossing](../scienc
 ### M15 · How large can preexisting nonsender amplitude become?
 
 Use unitarity to bound its contribution by the initial receiver and interior norm
-together.
+together. For a passive chain, check how a weighted contraction bounds the
+[part already in flight](../science/directed.md).
 
 Builds on M08, M14 ·
 [Why a fractional last portion costs a full crossing](../science/cone.md)
@@ -238,7 +248,8 @@ Builds on M18, M27, M28 ·
 ### M30 · What is the final time law?
 
 Join the interval obstruction and compact construction for fixed positive cap and desired
-receiver probability.
+receiver probability. Explain why the directed comparison gives a first-arrival
+probability instead of an integer number of coherent traversals.
 
 Builds on M19, M29 · [Model and result](../science/README.md)
 
