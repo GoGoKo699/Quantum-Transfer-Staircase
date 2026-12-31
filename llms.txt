@@ -22,3 +22,9 @@ to the sum over the entire interior.
 - [Executable checks](verification/check.py)
 
 Integrate a controlled wave packet and check the hopping cap and final shape.
+
+## A directed chain under the same interior cap
+
+[First arrival](science/directed.md) · [Numerical bound](verification/check_directed.py)
+
+The cap multiplies the passive one-way arrival profile. This statement concerns the first arrival window. The integer traversal law concerns reciprocal coherent control.

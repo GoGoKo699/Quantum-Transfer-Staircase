@@ -25,6 +25,16 @@ influence on the receiver. The receiver can gain at most the mass already in the
 up to this small error. Compact pulses with smooth edges attain the resulting integer
 bound.
 
+## What if the chain is one-way and lossy?
+
+[Directed-Quantum-Transfer-Front](https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front)
+gives the arrival profile of a passive directed chain. Applying the interior
+cap at an intermediate time shows that the cap multiplies that entire first
+profile. At a deadline where one half could arrive without the cap, a cap of one
+half reduces the optimal arrival probability to one quarter in the long-chain limit.
+
+[The directed model and weighted proof](science/directed.md)
+
 ## Read the argument
 
 - [Model, main result and example](science/README.md)
